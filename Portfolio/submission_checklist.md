@@ -21,6 +21,6 @@
 - [x] Confirm all capstone files are pushed to main.
 - [x] Include a planned data analytics certification in the roadmap; check current pricing before registration.
 - [x] Run the required jq extraction in WSL; the four profile fields and 100-post count were verified.
-- [ ] Verify that LinkedIn shows a headline, education, and a DeveloperPortfolio project entry with its GitHub link; capture that section if it has been updated.
+- [x] Verify the LinkedIn headline, Higher Education industry, K.R. Mangalam University education, and DeveloperPortfolio project entry with its GitHub link.
 
 Do not commit API tokens, private credentials, or a report containing placeholder personal details.
