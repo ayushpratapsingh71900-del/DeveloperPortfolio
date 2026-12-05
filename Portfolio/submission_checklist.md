@@ -17,7 +17,7 @@
 - [x] Add the genuine GitHub and LinkedIn profile screenshots supplied by the student.
 - [x] Add the genuine backup_demo.png screenshot and the updated GitHub profile screenshot supplied by the student.
 - [x] DeveloperPortfolio is pinned on the GitHub profile (confirmed by the student).
-- [ ] Enable GitHub Pages from the main branch root and verify the published URL.
+- [x] Enable GitHub Pages from the main branch root and verify the published URL: https://ayushpratapsingh71900-del.github.io/DeveloperPortfolio/.
 - [x] Confirm the 16-commit history is pushed to main.
 - [x] Include a planned data analytics certification in the roadmap; check current pricing before registration.
 

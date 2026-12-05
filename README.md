@@ -71,5 +71,5 @@ The Linux profile and raw terminal output preserve genuine readings collected in
 - The system report and public resume have been added using the details you supplied; the public resume omits your phone number.
 - Batch 2026-2030 is shown on the portfolio website.
 - Your GitHub and LinkedIn screenshots and the successful backup screenshot are included.
-- GitHub profile pinning has been confirmed. GitHub Pages still needs to be enabled from the main branch root to publish the live portfolio URL.
+- GitHub profile pinning is confirmed. The portfolio is live at [the GitHub Pages URL](https://ayushpratapsingh71900-del.github.io/DeveloperPortfolio/) from `main` / root.
 - Review the semester roadmap and planned certification before submitting.
