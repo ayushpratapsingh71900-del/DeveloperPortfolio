@@ -1,12 +1,23 @@
 # Submission Checklist
 
-- [ ] Confirm the four capstone sections are present in the README.
-- [ ] Run `bash Linux/verify_evidence.sh` and review the system profile and terminal output for accuracy.
-- [ ] Run `bash ShellScripts/test_backup.sh` and `node --test API/github_profile.test.js`.
-- [ ] If the instructor requires a live API result, run the command in `API/README.md` on a networked machine and review the JSON before attaching it.
-- [ ] Open `index.html` at desktop and mobile widths; check the menu, navigation links, and GitHub links.
-- [ ] Take and add genuine screenshots only if the course requires them.
-- [ ] Check the career roadmap and update it to match the direction and timeline I actually choose.
-- [ ] Review the GitHub commit history and confirm all intended files are pushed.
+## Prepared and checked
 
-Do not commit an API token, private credentials, or an unreviewed generated report.
+- [x] README lists all four 25-mark sections and links to the rubric evidence.
+- [x] Linux evidence verifier passes; system specifications and binary conversion are documented.
+- [x] Shell scripts pass their smoke tests, including success, invalid input, archive contents, and logging.
+- [x] Existing JavaScript API tests pass (6 tests); the Python collector ran against the public endpoints and its JSON files were reviewed.
+- [x] Portfolio links to GitHub and LinkedIn; the roadmap follows the selected Data Science direction.
+
+## Finish with your personal account details
+
+- [ ] Send your roll number and class batch.
+- [ ] Run the system report with your real roll number and save output to ShellScripts/sysinfo_output.txt.
+- [ ] Add your confirmed batch to the website.
+- [ ] Provide your current resume PDF so it can be placed at Portfolio/resume.pdf with accurate education, skills, and project links.
+- [ ] Capture and add genuine backup_demo.png, github_profile.png, and linkedin_profile.png screenshots as described in Screenshots/README.md.
+- [ ] Pin DeveloperPortfolio to your GitHub profile.
+- [ ] Enable GitHub Pages from the main branch root and verify the published page.
+- [ ] Review the final commit history and confirm all changes are pushed.
+- [ ] Review the planned certification choice and cost before registering.
+
+Do not commit API tokens, private credentials, or a report containing placeholder personal details.

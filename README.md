@@ -7,9 +7,9 @@ This repository brings together four practical sections worth 25 marks each: Lin
 | Section | Marks | Evidence in this repository |
 |---|---:|---|
 | Linux and System Documentation | 25 | [System profile](Linux/system_profile.md), [captured command output](Linux/commands_output.txt), [binary conversion notes](Linux/binary_conversion.md), and [evidence verifier](Linux/verify_evidence.sh) |
-| Shell Scripting | 25 | [Safe project backup script](ShellScripts/backup_project.sh) and [smoke test](ShellScripts/test_backup.sh) |
-| GitHub and API Interaction | 25 | [GitHub profile API client](API/github_profile.js), its [tests](API/github_profile.test.js), and [API guide](API/README.md) |
-| Portfolio and Career Roadmap | 25 | [Portfolio website](index.html) and [career roadmap](Portfolio/career_roadmap.md) |
+| Shell Scripting | 25 | [System report](ShellScripts/sysinfo.sh), [backup utility](ShellScripts/backup.sh), and [rubric script checks](ShellScripts/test_capstone.sh) |
+| GitHub and API Interaction | 25 | [Python API collector](API/fetch_api_data.py), raw [GitHub profile JSON](API/github_profile.json), [sample posts JSON](API/sample_posts.json), and [API summary](API/api_summary.md) |
+| Portfolio and Career Roadmap | 25 | [Portfolio website](index.html), [semester roadmap](Portfolio/learning_roadmap.md), and [submission checklist](Portfolio/submission_checklist.md) |
 
 ## Repository layout
 
@@ -17,7 +17,8 @@ This repository brings together four practical sections worth 25 marks each: Lin
 Linux/          System profile, terminal output, binary notes, verifier
 ShellScripts/   Safe backup utility and smoke test
 API/            GitHub public API client, documentation, and tests
-Portfolio/      Responsive site styles, menu behavior, roadmap, checklist
+Portfolio/      Responsive site, semester roadmap, checklist
+Screenshots/    Genuine backup, GitHub, and LinkedIn screenshots
 index.html      Portfolio landing page
 ```
 
@@ -28,6 +29,7 @@ Requirements: Bash on Linux or Git Bash on Windows, and Node.js 18 or later. The
 ```bash
 bash Linux/verify_evidence.sh
 bash ShellScripts/test_backup.sh
+bash ShellScripts/test_capstone.sh
 node --test API/github_profile.test.js
 node --check API/github_profile.js
 node --check Portfolio/site.js
@@ -45,8 +47,17 @@ To save the response locally, pass `--output API/profile_response.json`. That ge
 
 ## Open the portfolio
 
-Open `index.html` directly in a browser. The page is static and needs no build step or external images. It uses the name, study context, and account link already present on the public GitHub profile, and leaves out contact details, unsupported claims, and fabricated screenshots.
+Open `index.html` directly in a browser. The static page includes verified study context, GitHub and LinkedIn links, the capstone project, and the selected Data Science roadmap. No unsupported experience or fabricated screenshots are presented.
 
 ## Evidence notes
 
-The Linux profile and raw terminal output preserve the values already collected in Ubuntu on WSL2. Memory figures are sample readings and can change between runs. The storage note avoids claiming a physical drive type because that was not verified. No screenshots are included because none were supplied. See [the submission checklist](Portfolio/submission_checklist.md) before turning this in.
+The Linux profile and raw terminal output preserve genuine readings collected in Ubuntu on WSL2. Memory and volume usage are sample readings that can change. The NVMe SSD model and type were verified from Windows device information. Genuine screenshots still need to be captured and added under Screenshots. See [the submission checklist](Portfolio/submission_checklist.md) before turning this in.
+
+## Remaining personalized submission steps
+
+- Run the system report with your actual roll number and save its output as ShellScripts/sysinfo_output.txt.
+- Add your class batch to the portfolio header when it is known.
+- Add a current resume PDF at Portfolio/resume.pdf after verifying its personal details.
+- Capture genuine backup, GitHub profile, and LinkedIn screenshots; see [Screenshots instructions](Screenshots/README.md).
+- Pin DeveloperPortfolio on your GitHub profile and enable GitHub Pages from the main branch root.
+- Review the semester roadmap and planned certification before submitting.
