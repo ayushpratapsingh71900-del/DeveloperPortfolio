@@ -72,4 +72,4 @@ The Linux profile and raw terminal output preserve genuine readings collected in
 - Batch 2026-2030 is shown on the portfolio website.
 - Your GitHub and LinkedIn screenshots and the successful backup screenshot are included.
 - GitHub profile pinning is confirmed. The portfolio is live at [the GitHub Pages URL](https://ayushpratapsingh71900-del.github.io/DeveloperPortfolio/) from `main` / root.
-- Before submission, verify the LinkedIn headline and DeveloperPortfolio project entry on the live profile; education is already filled.
+- The LinkedIn headline, Higher Education industry, K.R. Mangalam University education, and DeveloperPortfolio project with its GitHub repository link are verified on the live profile.
