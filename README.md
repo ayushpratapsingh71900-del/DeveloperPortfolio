@@ -2,6 +2,9 @@
 
 This repository brings together four practical sections worth 25 marks each: Linux and system documentation, shell scripting, GitHub and API interaction, and a developer portfolio with a career roadmap.
 
+- **GitHub profile:** https://github.com/ayushpratapsingh71900-del
+- **LinkedIn:** https://www.linkedin.com/in/ayush-pratap-singh-40b372431/
+
 ## Capstone sections
 
 | Section | Marks | Evidence in this repository |
@@ -15,8 +18,8 @@ This repository brings together four practical sections worth 25 marks each: Lin
 
 ```text
 Linux/          System profile, terminal output, binary notes, verifier
-ShellScripts/   Safe backup utility and smoke test
-API/            GitHub public API client, documentation, and tests
+ShellScripts/   System report, one-folder backup utility, and tests
+API/            Python collector, raw JSON snapshots, API guide, JS client
 Portfolio/      Responsive site, semester roadmap, checklist
 Screenshots/    Genuine backup, GitHub, and LinkedIn screenshots
 index.html      Portfolio landing page
@@ -44,6 +47,16 @@ node API/github_profile.js --username ayushpratapsingh71900-del
 ```
 
 To save the response locally, pass `--output API/profile_response.json`. That generated file is ignored by Git so a live API snapshot is not accidentally committed. A network connection is required for the live request.
+
+## Fetch raw API evidence
+
+The Python collector saves the current public GitHub profile and JSONPlaceholder posts:
+
+~~~bash
+python3 API/fetch_api_data.py
+~~~
+
+Read [API/api_summary.md](API/api_summary.md) for the REST status-code summary and jq examples.
 
 ## Open the portfolio
 
