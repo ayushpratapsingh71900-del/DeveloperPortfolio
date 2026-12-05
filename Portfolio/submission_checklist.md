@@ -18,7 +18,7 @@
 - [x] Add the genuine backup_demo.png screenshot and the updated GitHub profile screenshot supplied by the student.
 - [x] DeveloperPortfolio is pinned on the GitHub profile (confirmed by the student).
 - [x] Enable GitHub Pages from the main branch root and verify the published URL: https://ayushpratapsingh71900-del.github.io/DeveloperPortfolio/.
-- [x] Confirm the 16-commit history is pushed to main.
+- [x] Confirm all capstone files are pushed to main.
 - [x] Include a planned data analytics certification in the roadmap; check current pricing before registration.
 
 Do not commit API tokens, private credentials, or a report containing placeholder personal details.

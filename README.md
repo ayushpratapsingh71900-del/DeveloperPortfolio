@@ -60,7 +60,7 @@ Read [API/api_summary.md](API/api_summary.md) for the REST status-code summary a
 
 ## Open the portfolio
 
-Open `index.html` directly in a browser. The static page includes verified study context, GitHub and LinkedIn links, the capstone project, and the selected Data Science roadmap. No unsupported experience or fabricated screenshots are presented.
+[View the live portfolio](https://ayushpratapsingh71900-del.github.io/DeveloperPortfolio/) or open `index.html` locally. The static page includes verified study context, GitHub and LinkedIn links, the capstone project, and the selected Data Science roadmap. No unsupported experience or fabricated screenshots are presented.
 
 ## Evidence notes
 
