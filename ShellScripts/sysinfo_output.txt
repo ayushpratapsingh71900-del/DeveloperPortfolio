@@ -1,0 +1,17 @@
+========================================
+System Information Report
+Name: Ayush Pratap Singh
+Roll No: 2601010229
+Date: Sat Dec  5 10:21:40 UTC 2026
+----------------------------------------
+CPU model: 12th Gen Intel(R) Core(TM) i3-1215U
+CPU cores: 4 physical (8 logical CPUs)
+Memory: Total: 3.7Gi | Used: 464Mi
+----------------------------------------
+Top 3 processes by CPU:
+    PID COMMAND         %CPU
+  15158 ps               100
+  15146 bash            20.0
+  15140 bash            18.7
+========================================
+Report generated successfully.
