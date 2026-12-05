@@ -44,3 +44,18 @@ jq '{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}'
 - `repos` labels the public repository count from `public_repos`.
 - `followers` reads the follower count.
 - `joined` labels the account creation timestamp from `created_at`.
+
+## Verified jq output
+
+The four-field filter returned the following values from the saved profile snapshot:
+
+~~~json
+{
+  "name": "Ayush Pratap Singh",
+  "repos": 23,
+  "followers": 1,
+  "joined": "2026-09-01T13:47:11Z"
+}
+~~~
+
+`jq length API/sample_posts.json` returned `100`.

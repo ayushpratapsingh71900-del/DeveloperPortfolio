@@ -20,7 +20,7 @@
 - [x] Enable GitHub Pages from the main branch root and verify the published URL: https://ayushpratapsingh71900-del.github.io/DeveloperPortfolio/.
 - [x] Confirm all capstone files are pushed to main.
 - [x] Include a planned data analytics certification in the roadmap; check current pricing before registration.
-- [ ] Run the required jq extraction in a jq-enabled terminal and show the four profile fields plus the post count.
+- [x] Run the required jq extraction in WSL; the four profile fields and 100-post count were verified.
 - [ ] Verify that LinkedIn shows a headline, education, and a DeveloperPortfolio project entry with its GitHub link; capture that section if it has been updated.
 
 Do not commit API tokens, private credentials, or a report containing placeholder personal details.
