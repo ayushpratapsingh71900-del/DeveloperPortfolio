@@ -1,0 +1,33 @@
+# API Summary
+
+## REST API
+
+A REST API exposes resources over HTTP using predictable URLs and methods. This project sends GET requests to public endpoints and reads their JSON responses.
+
+- GitHub user profile: https://api.github.com/users/ayushpratapsingh71900-del
+- Sample posts: https://jsonplaceholder.typicode.com/posts
+
+## HTTP status codes
+
+- **200 OK** means the request succeeded and the server returned the requested resource.
+- **404 Not Found** means the server could not find a resource at that URL. For example, a misspelled GitHub username returns 404.
+
+The collector checks for a successful response and reports request or JSON errors without silently writing bad data.
+
+## jq examples
+
+Show the GitHub username, display name, and public repository count:
+
+~~~bash
+jq '{login, name, public_repos}' API/github_profile.json
+~~~
+
+Show the first sample post's ID and title:
+
+~~~bash
+jq '.[0] | {id, title}' API/sample_posts.json
+~~~
+
+## Refresh the snapshots
+
+Run python3 API/fetch_api_data.py. The script saves raw JSON responses as github_profile.json and sample_posts.json in this folder. These are public API responses; no token or private data is used.

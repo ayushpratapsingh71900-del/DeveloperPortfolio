@@ -21,3 +21,7 @@ The output file is ignored by Git. The client uses unauthenticated public endpoi
 ## Error handling
 
 The client validates the username and API response shape, uses a request timeout, and reports HTTP or network errors with a non-zero exit status. The automated tests use mocked responses and do not require internet access. A separate live request can be used to confirm connectivity.
+
+## Raw rubric snapshots
+
+The capstone also requires raw JSON responses and a Python script. Run python3 API/fetch_api_data.py to save the public profile response as API/github_profile.json and the JSONPlaceholder posts response as API/sample_posts.json. See [the REST API and jq summary](api_summary.md).
