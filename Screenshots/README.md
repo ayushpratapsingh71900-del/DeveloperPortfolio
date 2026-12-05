@@ -1,9 +1,9 @@
-# Required Screenshots
+# Screenshots
 
-Place genuine screenshots captured from the actual project and account pages here. Do not use mockups or generated images as evidence. The GitHub and LinkedIn profile screenshots supplied by the student are already included.
+The repository includes genuine capstone evidence supplied or captured from the student's accounts and project.
 
-- **backup_demo.png:** show a real successful run of ShellScripts/backup.sh and the resulting archive.
-- **github_profile.png:** show the public GitHub profile and pinned DeveloperPortfolio repository.
-- **linkedin_profile.png:** show the actual LinkedIn profile page.
+- **backup_demo.png:** successful run of `ShellScripts/backup.sh` and the resulting archive.
+- **github_profile.png:** public GitHub profile showing the pinned DeveloperPortfolio repository.
+- **linkedin_profile.png:** supplied LinkedIn profile capture. The submission PDF contains a current screenshot of the DeveloperPortfolio project entry and links to the live profile and repository.
 
-Replace github_profile.png after the repository is pinned so the pinned project is visible. The backup demo screenshot still needs a real successful run of the script. Keep private notifications, messages, and unrelated account details out of screenshots.
+These are genuine captures, not mockups. Keep private notifications, messages, and unrelated account details out of any future screenshots.
