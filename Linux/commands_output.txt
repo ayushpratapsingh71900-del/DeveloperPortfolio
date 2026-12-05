@@ -1,32 +1,38 @@
-total 28
-drwxr-x--- 3 dell dell 4096 Dec  2 13:09 .
+COMMAND: ls -la ~
+total 32
+drwxr-x--- 3 dell dell 4096 Dec  4 19:55 .
 drwxr-xr-x 3 root root 4096 Dec  2 13:02 ..
--rw------- 1 dell dell   26 Dec  2 13:09 .bash_history
+-rw------- 1 dell dell 3200 Dec  4 19:56 .bash_history
 -rw-r--r-- 1 dell dell  220 Dec  2 13:02 .bash_logout
 -rw-r--r-- 1 dell dell 3771 Dec  2 13:02 .bashrc
 drwx------ 2 dell dell 4096 Dec  2 13:04 .cache
--rw-rw-r-- 1 dell dell    0 Dec  4 03:48 .motd_shown
+-rw------- 1 dell dell   20 Dec  4 19:55 .lesshst
+-rw-rw-r-- 1 dell dell    0 Dec  5 07:04 .motd_shown
 -rw-r--r-- 1 dell dell  807 Dec  2 13:02 .profile
+
+COMMAND: ps aux | head -10
 USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-root           1  0.2  0.3  21824 13356 ?        Ss   18:27   0:03 /sbin/init
-root           2  0.0  0.0   3820  2524 hvc0     Sl+  18:27   0:00 /init
-root           3  0.0  0.0   3680  2220 hvc0     S+   18:27   0:00 init-watcher
-root           8  0.0  0.0   3820  2292 hvc0     Sl+  18:28   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
-root          47  0.4  0.4  66764 15860 ?        S<s  18:28   0:06 /usr/lib/systemd/systemd-journald
-root          96  0.0  0.1  24944  6640 ?        Ss   18:28   0:01 /usr/lib/systemd/systemd-udevd
-systemd+     150  0.0  0.3  21348 13164 ?        Ss   18:28   0:00 /usr/lib/systemd/systemd-resolved
-systemd+     152  0.0  0.2  91040  7996 ?        Ssl  18:28   0:00 /usr/lib/systemd/systemd-timesyncd
-root         172  0.0  0.0   4244  2676 ?        Ss   18:28   0:00 /usr/sbin/cron -f -P
+root           1  0.1  0.3  22028 12428 ?        Ss   08:10   0:06 /usr/lib/systemd/systemd --system --deserialize=55
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  08:10   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   08:10   0:00 init-watcher
+root           8  0.0  0.0   3820  2292 hvc0     Sl+  08:10   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root         160  0.0  0.0   4244  2680 ?        Ss   08:10   0:00 /usr/sbin/cron -f -P
+message+     161  0.0  0.1   9832  5680 ?        Ss   08:10   0:02 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root         168  0.0  0.2  17996  8908 ?        Ss   08:10   0:01 /usr/lib/systemd/systemd-logind
+root         200  0.0  0.0   3124  1976 tty1     Ss+  08:10   0:00 /sbin/agetty -o -p -- \u --noclear - linux
+root         201  0.0  0.6 107044 23236 ?        Ssl  08:10   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+
+COMMAND: df -h
 Filesystem      Size  Used Avail Use% Mounted on
 none            1.9G     0  1.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
 /dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
 none            1.9G  4.0K  1.9G   1% /mnt/wsl
 drivers         162G  142G   21G  88% /usr/lib/wsl/drivers
-/dev/sdd       1007G  2.0G  954G   1% /
-none            1.9G   36K  1.9G   1% /mnt/wslg
+/dev/sdd       1007G  1.9G  954G   1% /
+none            1.9G   52K  1.9G   1% /mnt/wslg
 none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
 rootfs          1.9G  3.4M  1.9G   1% /init
-none            1.9G  504K  1.9G   1% /run
+none            1.9G  516K  1.9G   1% /run
 none            1.9G     0  1.9G   0% /run/lock
 none            1.9G     0  1.9G   0% /run/shm
 none            1.9G   80K  1.9G   1% /mnt/wslg/versions.txt
@@ -34,6 +40,8 @@ none            1.9G   80K  1.9G   1% /mnt/wslg/doc
 C:\             162G  142G   21G  88% /mnt/c
 D:\             293G   14G  280G   5% /mnt/d
 tmpfs           377M   20K  377M   1% /run/user/1000
+
+COMMAND: free -h
                total        used        free      shared  buff/cache   available
-Mem:           3.7Gi       420Mi       2.8Gi       4.1Mi       557Mi       3.3Gi
+Mem:           3.7Gi       427Mi       2.7Gi       4.1Mi       655Mi       3.3Gi
 Swap:          1.0Gi          0B       1.0Gi
