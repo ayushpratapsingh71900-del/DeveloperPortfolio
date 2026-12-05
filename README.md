@@ -64,12 +64,12 @@ Open `index.html` directly in a browser. The static page includes verified study
 
 ## Evidence notes
 
-The Linux profile and raw terminal output preserve genuine readings collected in Ubuntu on WSL2. Memory and volume usage are sample readings that can change. The NVMe SSD model and type were verified from Windows device information. Genuine screenshots still need to be captured and added under Screenshots. See [the submission checklist](Portfolio/submission_checklist.md) before turning this in.
+The Linux profile and raw terminal output preserve genuine readings collected in Ubuntu on WSL2. Memory and volume usage are sample readings that can change. The NVMe SSD model and type were verified from Windows device information. The Screenshots folder contains the genuine GitHub profile, LinkedIn profile, and successful backup run screenshots supplied or captured by the student. See [the submission checklist](Portfolio/submission_checklist.md) before turning this in.
 
 ## Remaining personalized submission steps
 
 - The system report and public resume have been added using the details you supplied; the public resume omits your phone number.
 - Batch 2026-2030 is shown on the portfolio website.
-- Your GitHub and LinkedIn screenshots are included. Add the genuine backup_demo.png screenshot and replace github_profile.png with a view showing the pinned repository.
-- Pin DeveloperPortfolio on your GitHub profile and enable GitHub Pages from the main branch root.
+- Your GitHub and LinkedIn screenshots and the successful backup screenshot are included.
+- GitHub profile pinning has been confirmed. GitHub Pages still needs to be enabled from the main branch root to publish the live portfolio URL.
 - Review the semester roadmap and planned certification before submitting.

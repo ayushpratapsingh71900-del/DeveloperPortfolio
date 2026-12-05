@@ -15,10 +15,10 @@
 - [x] Add the confirmed batch to the website.
 - [x] Add the supplied resume as a public-safe PDF with verified details and the DeveloperPortfolio project; phone number omitted.
 - [x] Add the genuine GitHub and LinkedIn profile screenshots supplied by the student.
-- [ ] Add genuine backup_demo.png and replace github_profile.png with a screenshot showing the pinned repository.
-- [ ] Pin DeveloperPortfolio to your GitHub profile.
+- [x] Add the genuine backup_demo.png screenshot and the updated GitHub profile screenshot supplied by the student.
+- [x] DeveloperPortfolio is pinned on the GitHub profile (confirmed by the student).
 - [ ] Enable GitHub Pages from the main branch root and verify the published URL.
-- [x] Confirm the 14-commit history is pushed to main.
+- [x] Confirm the 16-commit history is pushed to main.
 - [x] Include a planned data analytics certification in the roadmap; check current pricing before registration.
 
 Do not commit API tokens, private credentials, or a report containing placeholder personal details.
