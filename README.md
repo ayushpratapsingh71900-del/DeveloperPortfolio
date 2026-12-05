@@ -10,9 +10,9 @@ This repository brings together four practical sections worth 25 marks each: Lin
 | Section | Marks | Evidence in this repository |
 |---|---:|---|
 | Linux and System Documentation | 25 | [System profile](Linux/system_profile.md), [captured command output](Linux/commands_output.txt), [binary conversion notes](Linux/binary_conversion.md), and [evidence verifier](Linux/verify_evidence.sh) |
-| Shell Scripting | 25 | [System report](ShellScripts/sysinfo.sh), [backup utility](ShellScripts/backup.sh), and [rubric script checks](ShellScripts/test_capstone.sh) |
+| Shell Scripting | 25 | [System report](ShellScripts/sysinfo.sh), [saved report output](ShellScripts/sysinfo_output.txt), [backup utility](ShellScripts/backup.sh), and [script checks](ShellScripts/test_capstone.sh) |
 | GitHub and API Interaction | 25 | [Python API collector](API/fetch_api_data.py), raw [GitHub profile JSON](API/github_profile.json), [sample posts JSON](API/sample_posts.json), and [API summary](API/api_summary.md) |
-| Portfolio and Career Roadmap | 25 | [Portfolio website](index.html), [semester roadmap](Portfolio/learning_roadmap.md), and [submission checklist](Portfolio/submission_checklist.md) |
+| Portfolio and Career Roadmap | 25 | [Portfolio website](index.html), [resume PDF](Portfolio/resume.pdf), [semester roadmap](Portfolio/learning_roadmap.md), and [submission checklist](Portfolio/submission_checklist.md) |
 
 ## Repository layout
 
@@ -20,7 +20,7 @@ This repository brings together four practical sections worth 25 marks each: Lin
 Linux/          System profile, terminal output, binary notes, verifier
 ShellScripts/   System report, one-folder backup utility, and tests
 API/            Python collector, raw JSON snapshots, API guide, JS client
-Portfolio/      Responsive site, semester roadmap, checklist
+Portfolio/      Website, resume PDF, semester roadmap, checklist
 Screenshots/    Genuine backup, GitHub, and LinkedIn screenshots
 index.html      Portfolio landing page
 ```
@@ -68,9 +68,8 @@ The Linux profile and raw terminal output preserve genuine readings collected in
 
 ## Remaining personalized submission steps
 
-- Run the system report with your actual roll number and save its output as ShellScripts/sysinfo_output.txt.
-- Add your class batch to the portfolio header when it is known.
-- Add a current resume PDF at Portfolio/resume.pdf after verifying its personal details.
-- Capture genuine backup, GitHub profile, and LinkedIn screenshots; see [Screenshots instructions](Screenshots/README.md).
+- The system report and public resume have been added using the details you supplied; the public resume omits your phone number.
+- Batch 2026-2030 is shown on the portfolio website.
+- Your GitHub and LinkedIn screenshots are included. Add the genuine backup_demo.png screenshot and replace github_profile.png with a view showing the pinned repository.
 - Pin DeveloperPortfolio on your GitHub profile and enable GitHub Pages from the main branch root.
 - Review the semester roadmap and planned certification before submitting.

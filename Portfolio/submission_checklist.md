@@ -10,14 +10,15 @@
 
 ## Finish with your personal account details
 
-- [ ] Send your roll number and class batch.
-- [ ] Run the system report with your real roll number and save output to ShellScripts/sysinfo_output.txt.
-- [ ] Add your confirmed batch to the website.
-- [ ] Provide your current resume PDF so it can be placed at Portfolio/resume.pdf with accurate education, skills, and project links.
-- [ ] Capture and add genuine backup_demo.png, github_profile.png, and linkedin_profile.png screenshots as described in Screenshots/README.md.
+- [x] Roll number 2601010229 and batch 2026-2030 supplied.
+- [x] Generate the system report with the real roll number and save output to ShellScripts/sysinfo_output.txt.
+- [x] Add the confirmed batch to the website.
+- [x] Add the supplied resume as a public-safe PDF with verified details and the DeveloperPortfolio project; phone number omitted.
+- [x] Add the genuine GitHub and LinkedIn profile screenshots supplied by the student.
+- [ ] Add genuine backup_demo.png and replace github_profile.png with a screenshot showing the pinned repository.
 - [ ] Pin DeveloperPortfolio to your GitHub profile.
-- [ ] Enable GitHub Pages from the main branch root and verify the published page.
+- [ ] Enable GitHub Pages from the main branch root and verify the published URL.
 - [ ] Review the final commit history and confirm all changes are pushed.
-- [ ] Review the planned certification choice and cost before registering.
+- [x] Include a planned data analytics certification in the roadmap; check current pricing before registration.
 
 Do not commit API tokens, private credentials, or a report containing placeholder personal details.
